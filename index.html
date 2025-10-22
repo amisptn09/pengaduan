@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaduan dan Pemberdayaan Masyarakat - DPPPA Sumatera Selatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Dinas Pemberdayaan Perempuan dan Perlindungan Anak Provinsi Sumatera Selatan</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#pengaduan">Pengaduan</a></li>
+                <li><a href="#pemberdayaan">Pemberdayaan</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Selamat Datang</h2>
+        <p>Dinas Pemberdayaan Perempuan dan Perlindungan Anak (DPPPA) Provinsi Sumatera Selatan berkomitmen untuk melindungi hak-hak perempuan dan anak, serta memberdayakan masyarakat melalui program-program edukasi dan dukungan.</p>
+        <img src="https://via.placeholder.com/800x400?text=Logo+DPPPA+Sumsel" alt="Logo DPPPA Sumatera Selatan" style="width:100%; max-width:800px;">
+    </section>
+
+    <section id="pengaduan">
+        <h2>Formulir Pengaduan</h2>
+        <p>Laporkan kekerasan, diskriminasi, atau pelanggaran hak perempuan dan anak secara anonim. Kami akan menindaklanjuti dengan cepat.</p>
+        <form id="complaintForm">
+            <label for="name">Nama (Opsional):</label>
+            <input type="text" id="name" name="name"><br><br>
+            
+            <label for="email">Email (Opsional):</label>
+            <input type="email" id="email" name="email"><br><br>
+            
+            <label for="category">Kategori Pengaduan:</label>
+            <select id="category" name="category">
+                <option value="kekerasan">Kekerasan Terhadap Perempuan</option>
+                <option value="anak">Pelanggaran Hak Anak</option>
+                <option value="diskriminasi">Diskriminasi</option>
+                <option value="lainnya">Lainnya</option>
+            </select><br><br>
+            
+            <label for="description">Deskripsi Pengaduan:</label>
+            <textarea id="description" name="description" rows="5" required></textarea><br><br>
+            
+            <button type="submit">Kirim Pengaduan</button>
+        </form>
+        <p id="responseMessage"></p>
+    </section>
+
+    <section id="pemberdayaan">
+        <h2>Pemberdayaan Masyarakat</h2>
+        <p>Kami menyediakan sumber daya untuk meningkatkan kesadaran dan kemandirian masyarakat.</p>
+        <article>
+            <h3>Tips Pencegahan Kekerasan</h3>
+            <p>Pelajari cara mengenali tanda-tanda kekerasan dan langkah-langkah pencegahan. <a href="#">Baca lebih lanjut</a></p>
+        </article>
+        <article>
+            <h3>Program Edukasi Anak</h3>
+            <p>Informasi tentang program sekolah ramah anak dan dukungan psikologis. <a href="#">Baca lebih lanjut</a></p>
+        </article>
+        <article>
+            <h3>Sumber Daya Online</h3>
+            <ul>
+                <li><a href="https://www.kemenpppa.go.id/">Kementerian PPPA RI</a></li>
+                <li><a href="https://sumselprov.go.id/">Pemerintah Provinsi Sumatera Selatan</a></li>
+            </ul>
+        </article>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>Alamat: Jl. Contoh No. 123, Palembang, Sumatera Selatan</p>
+        <p>Telepon: (0711) 123-4567</p>
+        <p>Email: info@dpppa.sumsel.go.id</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Dinas Pemberdayaan Perempuan dan Perlindungan Anak Provinsi Sumatera Selatan. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

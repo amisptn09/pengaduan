@@ -1,0 +1,149 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e8f5e8 0%, #e3f2fd 100%); /* Gradien hijau muda ke biru muda */
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #1976d2 0%, #388e3c 100%); /* Gradien biru ke hijau */
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 0 0 10px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #c8e6c9; /* Hijau muda saat hover */
+}
+
+section {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    border-left: 5px solid #1976d2; /* Aksen biru */
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px); /* Efek hover untuk interaktivitas */
+}
+
+section h2 {
+    color: #388e3c; /* Hijau gelap */
+    border-bottom: 2px solid #1976d2;
+    padding-bottom: 0.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 2px solid #c8e6c9; /* Hijau muda */
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #1976d2; /* Biru saat fokus */
+    outline: none;
+    box-shadow: 0 0 5px rgba(25, 118, 210, 0.5);
+}
+
+button {
+    background: linear-gradient(135deg, #4caf50 0%, #2196f3 100%); /* Gradien hijau ke biru */
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #388e3c 0%, #1976d2 100%); /* Gradien lebih gelap */
+    transform: scale(1.05); /* Efek zoom */
+}
+
+article {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f1f8e9; /* Hijau sangat muda */
+    border-radius: 8px;
+    border-left: 4px solid #4caf50;
+}
+
+article h3 {
+    color: #2e7d32; /* Hijau gelap */
+}
+
+article a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #1976d2 0%, #388e3c 100%); /* Gradien biru ke hijau */
+    color: white;
+    font-size: 0.9rem;
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsivitas untuk mobile */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    nav ul li {
+        display: block;
+        margin: 0.5rem 0;
+    }
+    section {
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
